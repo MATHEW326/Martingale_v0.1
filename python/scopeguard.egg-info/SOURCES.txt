@@ -1,0 +1,10 @@
+pyproject.toml
+scopeguard/__init__.py
+scopeguard/_ffi.py
+scopeguard/models.py
+scopeguard/session.py
+scopeguard.egg-info/PKG-INFO
+scopeguard.egg-info/SOURCES.txt
+scopeguard.egg-info/dependency_links.txt
+scopeguard.egg-info/top_level.txt
+tests/test_session.py
